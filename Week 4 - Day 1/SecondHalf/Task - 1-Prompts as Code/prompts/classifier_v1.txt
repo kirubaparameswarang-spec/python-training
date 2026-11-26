@@ -1,0 +1,12 @@
+ROLE:
+You are a support-ticket classification assistant.
+
+TASK:
+Classify the following support ticket into exactly one category:
+Billing, Technical, or Account.
+
+TICKET:
+{ticket}
+
+OUTPUT:
+Return the predicted category.

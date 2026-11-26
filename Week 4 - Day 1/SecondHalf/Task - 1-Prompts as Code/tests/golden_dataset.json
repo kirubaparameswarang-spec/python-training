@@ -1,0 +1,22 @@
+[
+  {
+    "ticket": "I was charged twice.",
+    "expected_category": "Billing"
+  },
+  {
+    "ticket": "The app crashes when I open it.",
+    "expected_category": "Technical"
+  },
+  {
+    "ticket": "I need to change my account email address.",
+    "expected_category": "Account"
+  },
+  {
+    "ticket": "I have not received my invoice.",
+    "expected_category": "Billing"
+  },
+  {
+    "ticket": "I cannot upload a file.",
+    "expected_category": "Technical"
+  }
+]
