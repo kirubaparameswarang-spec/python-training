@@ -1,0 +1,48 @@
+RAG ASSISTANT API - FAILURE ANALYSIS
+====================================
+
+1. INITIAL TEST SUMMARY
+-----------------------
+Initial semantic-only retrieval did not consistently rank the most relevant evidence chunks at the top.
+
+Some questions retrieved conceptually related chunks ahead of the chunks containing the exact answer.
+
+2. FAILURE TYPE
+---------------
+Retrieval failure.
+
+3. ROOT CAUSE
+-------------
+Semantic similarity alone can rank conceptually related text higher than text containing the exact keywords and facts needed to answer a question.
+
+4. FIX APPLIED
+--------------
+Implemented hybrid retrieval:
+- Retrieve all indexed chunks as candidates.
+- Calculate keyword overlap.
+- Calculate semantic similarity.
+- Combine both scores using:
+  - 60% keyword relevance
+  - 40% semantic similarity
+- Rank chunks by the combined score.
+- Return the top 3 chunks with page metadata.
+
+5. RE-TEST RESULTS
+------------------
+After applying the fix:
+- All 6 answerable questions returned correct answers.
+- All 4 unanswerable questions returned "I don't know."
+- No unsupported sources were returned for unanswerable questions.
+
+Total: 10/10 tests passed.
+
+6. GENERATION FAILURE
+---------------------
+No incorrect generated answers were observed in the 10 post-fix API tests.
+
+The anti-hallucination prompt worked as expected.
+
+7. CONCLUSION
+-------------
+Hybrid retrieval improved the ranking of relevant evidence.
+All 10 API questions passed the final manual tests.
