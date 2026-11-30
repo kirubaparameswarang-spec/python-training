@@ -1,0 +1,12 @@
+{"ticket":"I was charged twice for my monthly subscription. Please reverse the extra payment.","category":"Billing"}
+{"ticket":"My invoice shows an incorrect amount and I need a corrected bill.","category":"Billing"}
+{"ticket":"I requested a refund last week, but the money has not reached my bank account.","category":"Billing"}
+{"ticket":"My subscription renewal payment was deducted unexpectedly.","category":"Billing"}
+{"ticket":"The application crashes every time I open the dashboard.","category":"Technical"}
+{"ticket":"I cannot export reports because the software displays an internal server error.","category":"Technical"}
+{"ticket":"The API integration returns HTTP 500 whenever I send a request.","category":"Technical"}
+{"ticket":"The application takes several minutes to load even though my internet connection is working.","category":"Technical"}
+{"ticket":"I forgot my password and cannot sign in to my account.","category":"Account"}
+{"ticket":"My account has been locked after several unsuccessful login attempts.","category":"Account"}
+{"ticket":"I want to change the email address registered with my profile.","category":"Account"}
+{"ticket":"I cannot receive the verification code on my new phone to access my account.","category":"Account"}
