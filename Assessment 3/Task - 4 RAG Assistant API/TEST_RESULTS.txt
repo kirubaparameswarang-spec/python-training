@@ -1,0 +1,46 @@
+RAG ASSISTANT API - TEST RESULTS
+================================
+
+ANSWERABLE QUESTIONS
+1. Night vision range: PASS - Up to 8 metres.
+2. Supported Wi-Fi band: PASS - 2.4 GHz only.
+3. Required power adapter: PASS - 5V / 2A.
+4. Maximum microSD capacity: PASS - 128 GB.
+5. Factory reset instructions: PASS - Press Reset for 10 seconds.
+6. Outdoor usage: PASS - Indoor use only.
+
+UNANSWERABLE QUESTIONS
+7. Bluetooth range: PASS - I don't know.
+8. Retail price: PASS - I don't know.
+9. Facial recognition: PASS - I don't know.
+10. Customer support phone number: PASS - I don't know.
+
+FINAL API TEST RESULTS
+----------------------
+Answerable: 6/6
+Unanswerable: 4/4
+Overall: 10/10
+
+RETRIEVAL CONFIGURATION
+-----------------------
+Vector database: ChromaDB
+Embedding model: all-MiniLM-L6-v2
+Chunk size: 512
+Chunk overlap: 50
+Candidate retrieval: All indexed chunks
+Final retrieval: Top 3 chunks
+Hybrid scoring:
+- Keyword relevance: 60%
+- Semantic similarity: 40%
+
+GENERATION CONFIGURATION
+------------------------
+Model: openai/gpt-oss-120b
+Temperature: 0
+Anti-hallucination prompt: Enabled
+
+API ENDPOINT
+------------
+POST /ask
+
+Status: All 10 tests passed successfully.

@@ -1,0 +1,43 @@
+RAG ASSISTANT API - CHAT TEST RESULTS
+=====================================
+
+TEST 1: PRODUCT MANUAL SEARCH
+-----------------------------
+Input:
+What Wi-Fi band does the SmartHome X1 camera support?
+
+Selected tool:
+search_product_manual
+
+Expected:
+2.4 GHz Wi-Fi only.
+
+Actual:
+The SmartHome X1 camera supports the 2.4 GHz Wi-Fi band.
+
+Result: PASS
+
+TEST 2: SUPPORT TICKET CLASSIFICATION
+-------------------------------------
+Input:
+I was charged twice for my monthly subscription.
+
+Selected tool:
+classify_support_ticket
+
+Expected:
+Billing
+
+Actual:
+Billing
+
+Result: PASS
+
+SUMMARY
+-------
+Product manual tool: PASS
+Classification tool: PASS
+Model tool selection: PASS
+HTTP responses: 200 OK
+
+Overall: 2/2 tests passed.
