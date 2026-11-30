@@ -1,0 +1,23 @@
+
+[
+  {
+    "id": 1,
+    "text": "Hello, my name is John Smith. I purchased a Dell laptop last week. The laptop screen keeps flickering. This is urgent because I need it for my work presentation tomorrow."
+  },
+  {
+    "id": 2,
+    "text": "Hi, I'm Sarah Wilson. I ordered a Samsung Galaxy phone, but I was charged twice for the same order. Please help me get the extra payment refunded."
+  },
+  {
+    "id": 3,
+    "text": "My name is David Brown. I cannot log in to my Microsoft account even after resetting my password. I need access to my account as soon as possible."
+  },
+  {
+    "id": 4,
+    "text": "Hello, I'm Emily Davis. My HP printer is printing blank pages. I have tried restarting it, but the problem continues. It is not extremely urgent."
+  },
+  {
+    "id": 5,
+    "text": "This is Michael Taylor. I bought an Apple iPad, but the battery drains very quickly. I would like assistance with this issue."
+  }
+]

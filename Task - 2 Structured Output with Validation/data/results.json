@@ -1,0 +1,57 @@
+[
+    {
+        "success": true,
+        "attempts": 1,
+        "data": {
+            "customer_name": "John Smith",
+            "product": "Dell laptop",
+            "issue_type": "screen flickering",
+            "urgency": 5,
+            "summary": "Laptop screen keeps flickering and needs urgent repair for work presentation tomorrow"
+        }
+    },
+    {
+        "success": true,
+        "attempts": 1,
+        "data": {
+            "customer_name": "Sarah Wilson",
+            "product": "Samsung Galaxy phone",
+            "issue_type": "Duplicate charge",
+            "urgency": 4,
+            "summary": "Customer was charged twice for the same order and requests a refund."
+        }
+    },
+    {
+        "success": true,
+        "attempts": 1,
+        "data": {
+            "customer_name": "David Brown",
+            "product": "Microsoft account",
+            "issue_type": "Login issue",
+            "urgency": 5,
+            "summary": "Unable to log in to Microsoft account after password reset, urgent access required."
+        }
+    },
+    {
+        "success": true,
+        "attempts": 1,
+        "data": {
+            "customer_name": "Emily Davis",
+            "product": "HP printer",
+            "issue_type": "printing blank pages",
+            "urgency": 2,
+            "summary": "HP printer printing blank pages despite restart."
+        }
+    },
+    {
+        "success": true,
+        "attempts": 1,
+        "data": {
+            "customer_name": "Michael Taylor",
+            "product": "Apple iPad",
+            "issue_type": "Battery",
+            "urgency": 3,
+            "summary": "Battery drains very quickly on Apple iPad"
+        }
+    }
+]
