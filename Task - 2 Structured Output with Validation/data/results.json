@@ -51,7 +51,7 @@
             "product": "Apple iPad",
             "issue_type": "Battery",
             "urgency": 3,
-            "summary": "Battery drains very quickly on Apple iPad"
+            "summary": "Battery drains quickly on Apple iPad."
         }
     }
 ]

@@ -59,8 +59,7 @@ def extract_ticket(ticket_text, max_attempts=3):
             }
 
         except ValidationError as error:
-            print(f"Attempt {attempt}: validation error")
-            print(error)
+            print(f"Attempt {attempt}: validation error (urgency must be 1-5)")
 
             messages.append({
                 "role": "assistant",
