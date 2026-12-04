@@ -1,0 +1,11 @@
+employee_id,name,department,designation,email,joining_date
+101,Aarav Sharma,Engineering,Software Engineer,aarav@company.com,2022-03-15
+102,Priya Patel,HR,HR Manager,priya@company.com,2020-07-10
+103,Rahul Verma,Finance,Accountant,rahul@company.com,2021-01-20
+104,Ananya Iyer,Engineering,Senior Developer,ananya@company.com,2019-11-05
+105,Vikram Singh,Sales,Sales Executive,vikram@company.com,2023-02-12
+106,Meera Nair,HR,HR Executive,meera@company.com,2022-08-01
+107,Arjun Kumar,Engineering,DevOps Engineer,arjun@company.com,2021-06-18
+108,Kavya Reddy,Finance,Financial Analyst,kavya@company.com,2023-04-03
+109,Rohan Das,Sales,Sales Manager,rohan@company.com,2018-09-25
+110,Diya Menon,Engineering,QA Engineer,diya@company.com,2022-12-12
