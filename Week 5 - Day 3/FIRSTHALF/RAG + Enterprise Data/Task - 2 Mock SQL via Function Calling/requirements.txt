@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+groq
+chromadb
+sentence-transformers
+langchain-text-splitters
+pandas
+python-dotenv
+pypdf
+pytest
