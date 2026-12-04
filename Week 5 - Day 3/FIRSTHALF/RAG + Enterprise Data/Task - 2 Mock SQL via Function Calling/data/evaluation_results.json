@@ -1,0 +1,110 @@
+[
+  {
+    "test_number": 1,
+    "question": "What are the Earned Leave rules?",
+    "expected_route": "policy",
+    "actual_route": "policy",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "**Earned Leave (EL) – Rules (as per the HR Policy Manual)**  \n\n1. **Entitlement & Accrual**  \n   * All employees are entitled to Earned Leave with pay for every complete year of service.  \n   * EL is credited on a **pro‑rata basis each month** (i.e., accrued monthly throughout the year).【Source: hr_policy.txt (OCR; printed page unavailable)】\n\n2. **Accumulation Limits**  \n   * EL may be accumulated only up to the limit specified in the “Local Leave Guidelines.”  \n   * Any excess accumulation **beyond that limit is not permissible** and will **lapse at the end of the year**【Source: hr_policy.txt (OCR; printed page unavailable)】\n\n3. **Utilisation**  \n   * The company encourages members to take EL to obtain a healthy break from work.  \n   * EL will be **sanctioned based on work exigency** and only if the employee can be spared without detriment to duties【Source: hr_policy.txt (OCR; printed page unavailable)】\n\n4. **Encashment & Payment on Separation**  \n   * **No leave encashment** is allowed during the employee’s tenure.  \n   * At the time of separation, **no CL (Casual Leave) is encashed**, but **EL (subject to the maximum accumulation limit)** is payable as per law【Source: hr_policy.txt (OCR; printed page unavailable)】\n\n5. **Payment Calculation on Exit**  \n   * For calculating the payable amount of EL at separation:  \n\n     \\[\n     \\text{Last drawn Basic Pay} \\div 26 \\times \\text{Entire Leave Balance (as per applicability)}\n     \\]\n\n   * A month is treated as **26 days** for this calculation【Source: hr_policy.txt (OCR; printed page unavailable)】\n\nThese points constitute the Earned Leave rules outlined in the provided HR policy document.",
+    "sources": [
+      "hr_policy.txt (OCR; printed page unavailable)",
+      "hr_policy.txt (OCR; printed page 13)"
+    ],
+    "execution_time_ms": 2719.24
+  },
+  {
+    "test_number": 2,
+    "question": "Explain the maternity leave policy.",
+    "expected_route": "policy",
+    "actual_route": "policy",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "The policy states that **female employees are entitled to Maternity Leave (ML)** in accordance with the latest amendment of the **Maternity Benefit Act 1961** or the **ESIC Act**, whichever is applicable to them.  \n\n- **Maximum duration:** Up to **twenty‑six (26) weeks** of leave, as prescribed by the relevant Act.  \n- **Combination with Earned Leave:** ML may be extended by using Earned Leave (EL) when there is a medical need. Any such extension must be supported by a **Medical Certificate from a Registered Medical Practitioner**.  \n\nThese provisions are outlined in the “V. Maternity Leave (ML)” section of the HR policy document【Source: hr_policy.txt (OCR; printed page unavailable)】.",
+    "sources": [
+      "hr_policy.txt (OCR; printed page unavailable)"
+    ],
+    "execution_time_ms": 1624.9
+  },
+  {
+    "test_number": 3,
+    "question": "How does leave encashment work?",
+    "expected_route": "policy",
+    "actual_route": "policy",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "Leave encashment is **not permitted while an employee is still employed**.  \nWhen an employee separates from the company, **only Earned Leave (EL)** – subject to the maximum accumulation limits in the local leave guidelines – may be paid out; **no Casual Leave (CL) is encashed**.  \n\nThe payout is calculated on a **26‑day month basis** using the formula:  \n\n\\[\n\\text{Payout} = \\frac{\\text{Last drawn Basic Pay}}{26} \\times \\text{Entire Leave Balance (as per applicability)}\n\\]\n\n**Source:** HR Policy Manual, “IX. Leave Approval” (page 13) – “No leave encashment shall be done to any member during his/her tenure… At the time of parting no CL shall be encashed. However, the EL… shall be payable as per law. For calculation purpose, a month is treated as 26 days and the calculation is done as follows: Last drawn Basic Pay/26 x Entire Leave Balance (As per applicability).”",
+    "sources": [
+      "hr_policy.txt (OCR; printed page unavailable)",
+      "hr_policy.txt (OCR; printed page 13)"
+    ],
+    "execution_time_ms": 1890.9
+  },
+  {
+    "test_number": 4,
+    "question": "How many annual leave days does employee 102 have remaining?",
+    "expected_route": "sql",
+    "actual_route": "sql",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "Employee 102 has **16 annual leave days** remaining.",
+    "sources": [
+      "SQLite mock HR database via approved SQL tools"
+    ],
+    "execution_time_ms": 1053.95
+  },
+  {
+    "test_number": 5,
+    "question": "Show employee 101 payslip for 2025-01.",
+    "expected_route": "sql",
+    "actual_route": "sql",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "I’m sorry, but there is no payslip on record for employee 101 for January 2025.",
+    "sources": [
+      "SQLite mock HR database via approved SQL tools"
+    ],
+    "execution_time_ms": 844.33
+  },
+  {
+    "test_number": 6,
+    "question": "How many employees are in the IT department?",
+    "expected_route": "sql",
+    "actual_route": "sql",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "The system reports that there are **0 employees** in the IT department.",
+    "sources": [
+      "SQLite mock HR database via approved SQL tools"
+    ],
+    "execution_time_ms": 913.72
+  },
+  {
+    "test_number": 7,
+    "question": "Explain the leave policy and check employee 102's leave balance.",
+    "expected_route": "mixed",
+    "actual_route": "mixed",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "POLICY INFORMATION:\n**Leave Policy – Summary**\n\n| Aspect | Details |\n|--------|---------|\n| **Purpose** | The policy regulates all forms of leave that accrue to permanent employees and sets out the procedures for granting and taking leave. (Source: hr_policy.txt) |\n| **Applicability** | Leave entitlements are governed by the relevant labour law for each location: <br>• Corporate Office, Delhi – Shop & Establishment Act, 1954 <br>• OF/ OFC Division – Factories Act, 1948 & Industrial Employment (Standing Order) Rules, 1963 <br>• FRP Division, Reengus – Factories Act, 1948 & Industrial Employment (Standing Order) Rules, 1963 <br>• Service Division, Jaipur – Rajasthan Shop & Establishment Act, 1958 (Source: hr_policy.txt) |\n| **Earned Leave (EL)** | • All permanent employees earn EL with pay for each complete year of service. <br>• EL is credited on a pro‑rata monthly basis. <br>• Accumulation beyond the prescribed limit is not allowed and any excess lapses at year‑end. <br>• EL may be sanctioned only when work exigencies permit the employee to be absent without harming duties. (Source: hr_policy.txt) |\n| **Casual Leave (CL)** | • Available from the date of joining for unforeseen short‑term needs. <br>• Maximum of **3 days** can be taken at a time. <br>• Employees who have served only part of a calendar year receive CL proportionate to their service. <br>• CL **lapses** at the end of the calendar year and cannot be carried forward. <br>• Half‑day CL is permitted. (Source: hr_policy.txt) |\n\n**Key Points**\n\n- The policy applies only to permanent (full‑time) employees.  \n- Leave types covered in the excerpt are **Earned Leave** and **Casual Leave**; each has specific accrual, usage, and lapse rules.  \n- Eligibility and entitlement are tied to the statutory act applicable to the employee’s work location.  \n\n*All information is taken directly from the provided HR policy document.*\n\nEMPLOYEE DATA:\nEmployee 102 has **16 annual leave days** remaining.",
+    "sources": [
+      "hr_policy.txt (OCR; printed page unavailable)",
+      "SQLite mock HR database via approved SQL tools"
+    ],
+    "execution_time_ms": 3084.81
+  },
+  {
+    "test_number": 8,
+    "question": "Explain the Earned Leave rules and show employee 101's payslip for 2025-01.",
+    "expected_route": "mixed",
+    "actual_route": "mixed",
+    "routing_correct": true,
+    "answer_correct": true,
+    "answer": "POLICY INFORMATION:\nEarned Leave (EL) is granted to all permanent employees for each **complete year of service** with pay.  \n\n* **Accrual** – EL is credited on a **pro‑rata basis each month** throughout the year.  \n* **Maximum balance** – Employees may accumulate EL only up to the limit set by the policy; any excess accumulation is **not permissible and will lapse at the end of the year**.  \n* **Use of leave** – The company encourages staff to take EL to obtain a healthy break, but **sanction of EL depends on the exigency of work** and whether the employee can be spared without harming his/her duties.  \n\nThese points are taken from the Earned Leave section of the policy document【Source: hr_policy.txt (OCR; printed page unavailable)】.\n\nEMPLOYEE DATA:\nI’m sorry, but there is no payslip on record for employee 101 for January 2025.",
+    "sources": [
+      "hr_policy.txt (OCR; printed page unavailable)",
+      "SQLite mock HR database via approved SQL tools"
+    ],
+    "execution_time_ms": 2382.27
+  }
+]
