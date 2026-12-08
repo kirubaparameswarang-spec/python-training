@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+What is the status and duration of leave record L013?,['Source: leave_records.csv\nleave_id: L013 | employee_id: 105 | leave_type: Annual | start_date: 2026-07-06 | end_date: 2026-07-10 | days: 5 | status: Pending'],"The status of leave record L013 is Pending, and its duration is 5 days.",Leave record L013 is Pending and is for 5 days.,1.0,1.0,0.9999999999,1.0

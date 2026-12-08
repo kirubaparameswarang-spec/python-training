@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+What are the office hours stated in the sample company policy?,"['Source: sample.pdf, Page: 1\nCompany Employee Policy\nEmployees receive 20 days of annual leave each year.\nOffice hours are 9 AM to 5 PM, Monday to Friday.']","Office hours are 9 AM to 5 PM, Monday to Friday.","Office hours are 9 AM to 5 PM, Monday to Friday.",1.0,0.7602286155111453,0.9999999999,1.0

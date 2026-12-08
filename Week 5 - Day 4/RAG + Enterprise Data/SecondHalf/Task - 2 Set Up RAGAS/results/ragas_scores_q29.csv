@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+What was employee 106's net salary in November 2026 according to the SQL payslips table?,"['SQL payslip record: Employee ID: 106, Month: 2026-11, Gross salary: 60000.0, Deductions: 6000.0, Net salary: 54000.0']","Employee 106’s net salary in November 2026 was 54,000.0.",Employee 106's net salary for November 2026 was 54000.0.,1.0,0.894878179797566,0.9999999999,1.0

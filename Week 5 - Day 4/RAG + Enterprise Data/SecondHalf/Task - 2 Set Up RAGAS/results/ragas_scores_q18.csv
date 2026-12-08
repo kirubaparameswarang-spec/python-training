@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+"What is employee 104's name, department, and designation in employees.csv?",['Source: employees.csv\nemployee_id: 104 | name: Ananya Iyer | department: Engineering | designation: Senior Developer | email: ananya@company.com | joining_date: 2019-11-05'],"Employee 104's name is Ananya Iyer, department is Engineering, and designation is Senior Developer.","Employee 104 is Ananya Iyer, in the Engineering department, with the designation Senior Developer.",,,,
