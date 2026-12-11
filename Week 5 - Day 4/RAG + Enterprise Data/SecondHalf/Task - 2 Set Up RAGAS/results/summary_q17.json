@@ -1,6 +1,6 @@
 {
     "faithfulness": null,
-    "answer_relevancy": null,
+    "answer_relevancy": 0.8574717938431395,
     "context_precision": null,
     "context_recall": null
 }

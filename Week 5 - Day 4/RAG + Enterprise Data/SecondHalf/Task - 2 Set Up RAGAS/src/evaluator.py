@@ -1,5 +1,6 @@
 import os
 import json
+import logging
 from pathlib import Path
 
 import pandas as pd
@@ -29,6 +30,21 @@ INPUT_PATH = PROJECT_ROOT / "data" / "evaluation_results.jsonl"
 RESULTS_DIR = PROJECT_ROOT / "results"
 SCORES_PATH = RESULTS_DIR / "ragas_scores.csv"
 SUMMARY_PATH = RESULTS_DIR / "summary.json"
+ERROR_LOG_PATH = RESULTS_DIR / "ragas_errors.log"
+
+RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+logging.basicConfig(
+    level=logging.ERROR,
+    format="%(asctime)s | %(name)s | %(levelname)s | %(message)s",
+    handlers=[
+        logging.FileHandler(ERROR_LOG_PATH, encoding="utf-8"),
+        logging.StreamHandler(),
+    ],
+    force=True,
+)
+
+logger = logging.getLogger("ragas_evaluation")
 
 
 def create_metrics():
