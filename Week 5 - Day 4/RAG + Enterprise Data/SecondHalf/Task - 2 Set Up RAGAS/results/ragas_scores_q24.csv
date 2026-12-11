@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+"Who is employee 101 in the SQL employees table, and what is their department and designation?","['SQL employees record: Employee ID: 101, Name: Anita, Department: HR, Designation: HR Manager']","Employee 101 is Anita, and they work in the HR department as an HR Manager.","Employee 101 is Anita, in the HR department, with the designation HR Manager.",1.0,0.7942241793499354,0.9999999999,1.0

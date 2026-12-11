@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What does HR-204 specify about annual leave?",
+    "expected_chunk_ids": [5]
+  },
+  {
+    "id": 2,
+    "question": "How many days of annual leave do employees receive each year?",
+    "expected_chunk_ids": [5]
+  },
+  {
+    "id": 3,
+    "question": "Where must employees submit their leave requests?",
+    "expected_chunk_ids": [2, 5]
+  },
+  {
+    "id": 4,
+    "question": "Who must approve an employee's leave before they take time off?",
+    "expected_chunk_ids": [2, 5]
+  },
+  {
+    "id": 5,
+    "question": "What must employees do when taking sick leave?",
+    "expected_chunk_ids": [5]
+  },
+  {
+    "id": 6,
+    "question": "When may medical documentation be requested for an employee's absence?",
+    "expected_chunk_ids": [5]
+  },
+  {
+    "id": 7,
+    "question": "How many hours are in the standard working week?",
+    "expected_chunk_ids": [5, 6]
+  },
+  {
+    "id": 8,
+    "question": "What should employees do when they find workplace hazards?",
+    "expected_chunk_ids": [7]
+  },
+  {
+    "id": 9,
+    "question": "What must employees ensure about emergency exits?",
+    "expected_chunk_ids": [7]
+  },
+  {
+    "id": 10,
+    "question": "How many annual leave days does Arun currently have remaining?",
+    "expected_chunk_ids": [8]
+  }
+]

@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+How many annual leave days does employee 103 have remaining according to the SQL leaves table?,"['SQL leaves record: Employee ID: 103, Leave type: Annual, Total days: 24, Used days: 10, Remaining days: 14']",Employee 103 has 14 annual leave days remaining.,Employee 103 has 14 annual leave days remaining (24 total days minus 10 used days).,1.0,0.9189152510763403,0.9999999999,1.0

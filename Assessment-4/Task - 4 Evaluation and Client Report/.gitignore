@@ -1,0 +1,19 @@
+﻿# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*_backup.*
+*.bak
+
+# Local evaluation cache
+results/ragas_cache/

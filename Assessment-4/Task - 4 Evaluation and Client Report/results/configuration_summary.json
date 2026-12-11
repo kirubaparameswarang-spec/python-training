@@ -1,0 +1,24 @@
+[
+    {
+        "configuration": "Vector",
+        "answerable_questions": 12,
+        "hits_at_3": 12,
+        "hit_at_3": 1.0,
+        "answer_matches": 12,
+        "answer_match_rate": 1.0,
+        "unanswerable_questions": 3,
+        "correct_abstentions": 3,
+        "correct_abstention_rate": 1.0
+    },
+    {
+        "configuration": "Hybrid_Reranking",
+        "answerable_questions": 12,
+        "hits_at_3": 12,
+        "hit_at_3": 1.0,
+        "answer_matches": 12,
+        "answer_match_rate": 1.0,
+        "unanswerable_questions": 3,
+        "correct_abstentions": 3,
+        "correct_abstention_rate": 1.0
+    }
+]

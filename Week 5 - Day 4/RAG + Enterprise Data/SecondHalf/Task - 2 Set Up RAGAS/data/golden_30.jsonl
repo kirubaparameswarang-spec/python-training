@@ -1,0 +1,30 @@
+﻿{"question":"How must employees submit planned leave requests?","ground_truth":"Leave requests must be submitted through the employee portal and approved by the reporting manager.","source":"policy.pdf","page":2}
+{"question":"How should employees report emergency leave?","ground_truth":"Emergency leave should be reported to the manager as soon as reasonably possible.","source":"policy.pdf","page":2}
+{"question":"Which system must employees use to record attendance?","ground_truth":"Employees must record attendance using the approved attendance system.","source":"policy.pdf","page":3}
+{"question":"What may happen after repeated attendance violations?","ground_truth":"Repeated attendance violations may result in corrective action.","source":"policy.pdf","page":3}
+{"question":"What approval is required before employees work additional hours?","ground_truth":"Employees must obtain approval before working additional hours.","source":"policy.pdf","page":4}
+{"question":"What is required for flexible working arrangements?","ground_truth":"Flexible working arrangements require manager approval and must meet business requirements.","source":"policy.pdf","page":4}
+{"question":"How frequently are employee salaries processed?","ground_truth":"Employee salaries are processed monthly through the organization's approved payroll system.","source":"policy.pdf","page":5}
+{"question":"What determines employee benefit eligibility?","ground_truth":"Benefit eligibility depends on employment status and applicable company rules.","source":"policy.pdf","page":6}
+{"question":"How many annual leave days does the sample company policy provide each year?","ground_truth":"Employees receive 20 days of annual leave each year.","source":"sample.pdf","page":1}
+{"question":"What are the office hours stated in the sample company policy?","ground_truth":"Office hours are 9 AM to 5 PM, Monday to Friday.","source":"sample.pdf","page":1}
+{"question":"How many annual leave days can employees carry forward to the next year under policy.pdf?","ground_truth":"I don't know","source":"policy.pdf","page":null}
+{"question":"What is the exact overtime payment rate stated in policy.pdf?","ground_truth":"I don't know","source":"policy.pdf","page":null}
+{"question":"How many sick leave days are employees entitled to each year according to policy.pdf?","ground_truth":"I don't know","source":"policy.pdf","page":null}
+{"question":"On which exact calendar date are monthly salaries paid according to policy.pdf?","ground_truth":"I don't know","source":"policy.pdf","page":null}
+{"question":"What amount does the company reimburse employees for home internet during remote work?","ground_truth":"I don't know","source":"policy.pdf","page":null}
+{"question":"Who is employee 101 in employees.csv, and what is their department and designation?","ground_truth":"Employee 101 is Aarav Sharma, in the Engineering department, with the designation Software Engineer.","source":"employees.csv","page":null}
+{"question":"What is employee 102's name, department, and designation in employees.csv?","ground_truth":"Employee 102 is Priya Patel, in the HR department, with the designation HR Manager.","source":"employees.csv","page":null}
+{"question":"What is employee 104's name, department, and designation in employees.csv?","ground_truth":"Employee 104 is Ananya Iyer, in the Engineering department, with the designation Senior Developer.","source":"employees.csv","page":null}
+{"question":"What is employee 108's name, department, and designation in employees.csv?","ground_truth":"Employee 108 is Kavya Reddy, in the Finance department, with the designation Financial Analyst.","source":"employees.csv","page":null}
+{"question":"What is the status and duration of leave record L004?","ground_truth":"Leave record L004 is Pending and is for 2 days.","source":"leave_records.csv","page":null}
+{"question":"What type of leave was recorded in L008, and what is its status and duration?","ground_truth":"Leave record L008 is Annual leave, Approved, for 3 days.","source":"leave_records.csv","page":null}
+{"question":"What is the status and duration of leave record L010?","ground_truth":"Leave record L010 is Pending and is for 3 days.","source":"leave_records.csv","page":null}
+{"question":"What is the status and duration of leave record L013?","ground_truth":"Leave record L013 is Pending and is for 5 days.","source":"leave_records.csv","page":null}
+{"question":"Who is employee 101 in the SQL employees table, and what is their department and designation?","ground_truth":"Employee 101 is Anita, in the HR department, with the designation HR Manager.","source":"mock_hr.db:employees","page":null}
+{"question":"Who is employee 104 in the SQL employees table, and what is their department and designation?","ground_truth":"Employee 104 is Arjun, in the Engineering department, with the designation Senior Developer.","source":"mock_hr.db:employees","page":null}
+{"question":"How many annual leave days does employee 103 have remaining according to the SQL leaves table?","ground_truth":"Employee 103 has 14 annual leave days remaining (24 total days minus 10 used days).","source":"mock_hr.db:leaves","page":null}
+{"question":"What was employee 101's net salary in November 2026 according to the SQL payslips table?","ground_truth":"Employee 101's net salary for November 2026 was 67500.0.","source":"mock_hr.db:payslips","page":null}
+{"question":"What was employee 104's net salary in November 2026 according to the SQL payslips table?","ground_truth":"Employee 104's net salary for November 2026 was 85500.0.","source":"mock_hr.db:payslips","page":null}
+{"question":"What was employee 106's net salary in November 2026 according to the SQL payslips table?","ground_truth":"Employee 106's net salary for November 2026 was 54000.0.","source":"mock_hr.db:payslips","page":null}
+{"question":"Who is employee 106 in the SQL employees table, and what is their department and designation?","ground_truth":"Employee 106 is Karthik, in the Sales department, with the designation Sales Executive.","source":"mock_hr.db:employees","page":null}

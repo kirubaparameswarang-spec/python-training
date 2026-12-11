@@ -1,0 +1,2 @@
+user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+"What is employee 102's name, department, and designation in employees.csv?",['Source: employees.csv\nemployee_id: 102 | name: Priya Patel | department: HR | designation: HR Manager | email: priya@company.com | joining_date: 2020-07-10'],"Employee 102's name is Priya Patel, department is HR, and designation is HR Manager.","Employee 102 is Priya Patel, in the HR department, with the designation HR Manager.",,,,

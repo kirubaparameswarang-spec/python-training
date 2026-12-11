@@ -1,0 +1,8 @@
+ragas
+datasets
+openai
+sentence-transformers
+python-dotenv
+pandas
+chromadb
+langchain-huggingface

@@ -1,0 +1,60 @@
+{
+    "questions_expected": 30,
+    "question_reports_found": 30,
+    "missing_question_files": [],
+    "all_30_average_scores": {
+        "faithfulness": 0.802469135802469,
+        "answer_relevancy": 0.7184231212773834,
+        "context_precision": 0.8002136751395654,
+        "context_recall": 0.8076923076923077
+    },
+    "all_30_nan_counts": {
+        "faithfulness": 3,
+        "answer_relevancy": 4,
+        "context_precision": 4,
+        "context_recall": 4
+    },
+    "answerable_question_count": 25,
+    "answerable_questions_average_scores": {
+        "faithfulness": 0.9848484848484848,
+        "answer_relevancy": 0.8894762453910459,
+        "context_precision": 0.9907407406489858,
+        "context_recall": 1.0
+    },
+    "answerable_questions_nan_counts": {
+        "faithfulness": 3,
+        "answer_relevancy": 4,
+        "context_precision": 4,
+        "context_recall": 4
+    },
+    "unanswerable_questions": [
+        11,
+        12,
+        13,
+        14,
+        15
+    ],
+    "abstention_checks": [
+        {
+            "question": 11,
+            "answer_matches_ground_truth": true
+        },
+        {
+            "question": 12,
+            "answer_matches_ground_truth": true
+        },
+        {
+            "question": 13,
+            "answer_matches_ground_truth": true
+        },
+        {
+            "question": 14,
+            "answer_matches_ground_truth": true
+        },
+        {
+            "question": 15,
+            "answer_matches_ground_truth": true
+        }
+    ],
+    "abstentions_correct": 5
+}
