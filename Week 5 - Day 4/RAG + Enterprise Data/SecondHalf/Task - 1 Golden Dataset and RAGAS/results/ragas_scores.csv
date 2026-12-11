@@ -1,0 +1,31 @@
+question,faithfulness,answer_relevancy,context_precision,context_recall
+How must employees submit planned leave requests?,1.0,0.9751838937958396,0.9999999999,1.0
+How should employees report emergency leave?,1.0,0.8766115893695976,0.8055555555287036,1.0
+Which system must employees use to record attendance?,1.0,0.9999999999999996,0.9999999999,1.0
+What may happen after repeated attendance violations?,1.0,0.958181717983571,0.9999999999,1.0
+What approval is required before employees work additional hours?,1.0,0.8408287832912457,0.9999999999,1.0
+What is required for flexible working arrangements?,1.0,0.9999999999999997,0.99999999995,1.0
+How frequently are employee salaries processed?,1.0,0.9914372462502289,0.9999999999,1.0
+What determines employee benefit eligibility?,1.0,0.9999999999999994,0.99999999995,1.0
+How many annual leave days does the sample company policy provide each year?,1.0,0.8822406206846963,0.9999999999,1.0
+What are the office hours stated in the sample company policy?,1.0,0.760228617189612,0.9999999999,1.0
+How many annual leave days can employees carry forward to the next year under policy.pdf?,0.0,0.0,0.0,0.0
+What is the exact overtime payment rate stated in policy.pdf?,0.0,0.0,0.0,0.0
+How many sick leave days are employees entitled to each year according to policy.pdf?,0.0,0.0,0.0,0.0
+On which exact calendar date are monthly salaries paid according to policy.pdf?,0.0,0.0,0.0,0.0
+What amount does the company reimburse employees for home internet during remote work?,0.0,0.0,0.0,0.0
+"Who is employee 101 in employees.csv, and what is their department and designation?",1.0,0.7996449770381807,0.9999999999,1.0
+"What is employee 102's name, department, and designation in employees.csv?",1.0,0.7457001793421661,0.9999999999,1.0
+"What is employee 104's name, department, and designation in employees.csv?",1.0,0.7650155474612029,0.9999999999,1.0
+"What is employee 108's name, department, and designation in employees.csv?",1.0,0.7603596178365072,0.9999999999,1.0
+What is the status and duration of leave record L004?,1.0,0.3921792884009408,0.9999999999,1.0
+"What type of leave was recorded in L008, and what is its status and duration?",1.0,0.8450001161252366,0.9999999999,1.0
+What is the status and duration of leave record L010?,1.0,0.3911556200056639,0.9999999999,1.0
+What is the status and duration of leave record L013?,1.0,0.40566521669085526,0.9999999999,1.0
+"Who is employee 101 in the SQL employees table, and what is their department and designation?",1.0,0.7766786243944336,0.9999999999,1.0
+"Who is employee 104 in the SQL employees table, and what is their department and designation?",1.0,0.7427234764101956,0.9999999999,1.0
+How many annual leave days does employee 103 have remaining according to the SQL leaves table?,1.0,0.9189152503355236,0.9999999999,1.0
+What was employee 101's net salary in November 2026 according to the SQL payslips table?,1.0,0.8962187478490571,0.9999999999,1.0
+What was employee 104's net salary in November 2026 according to the SQL payslips table?,1.0,0.9034602646238135,0.9999999999,1.0
+What was employee 106's net salary in November 2026 according to the SQL payslips table?,1.0,0.8932601538935375,0.9999999999,1.0
+"Who is employee 106 in the SQL employees table, and what is their department and designation?",1.0,0.6820457420738516,0.9999999999,1.0

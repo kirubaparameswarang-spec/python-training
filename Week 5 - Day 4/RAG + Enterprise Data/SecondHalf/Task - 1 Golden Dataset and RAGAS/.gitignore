@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# API credentials
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Vector database
+chroma_db/
+
+# Local database files
+*.db
