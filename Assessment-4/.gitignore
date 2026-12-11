@@ -1,0 +1,41 @@
+﻿# Python virtual environments
+.venv/
+.venv-*/
+**/.venv/
+**/.venv-*/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+
+# Local source documents and potentially confidential data
+**/data/*.docx
+**/data/*.pdf
+**/data/*.xlsx
+**/data/*.png
+**/data/*.db
+**/data/indexed_chunks.json
+**/data/ingestion_manifest.json
+
+# Backup and recovered files
+*.bak
+*_backup.*
+*_before_security_fix.*
+README_recovered.md
+README_role_access_section.md
+
+# Detailed evaluation CSVs may contain retrieved private context
+configuration_results*.csv
+
+# Dataset contains employee-specific test information
+Task - 4 Evaluation and Client Report/data/golden_dataset.json
