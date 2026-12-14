@@ -1,0 +1,12 @@
+groq
+python-dotenv
+chromadb
+rank-bm25
+sentence-transformers
+pandas
+matplotlib
+ragas
+datasets
+langchain
+langchain-community
+langchain-text-splittersopenai
